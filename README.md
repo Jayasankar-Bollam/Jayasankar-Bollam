@@ -8,7 +8,7 @@
 
 ###
 
-<p align="left">I'm Full Stack Developer and AI Enthusiast</p>
+<p align="left">AI-Powered Full Stack Developer | MERN</p>
 
 ###
 
@@ -16,7 +16,7 @@
 
 ###
 
-<p align="left">🔭 I’m currently working on Gen AI+Fullstack web development<br>🌱 I’m currently learning AI<br>🤔 I’m looking for help with AI<br>💬 Ask me about Full Stack Development <br>📫 How to reach me:<a href="mailto:jayasankarbollam01@gmail.com">jayasankarbollam01@gmail.com</a></p>
+<p align="left">🔭 I’m currently working on Gen AI + RAG + Langchain + Fullstack web development<br>🌱 I’m currently learning AI<br>🤔 I’m looking for help with AI<br>💬 Ask me about Full Stack Development <br>📫 How to reach me:<a href="mailto:jayasankarbollam01@gmail.com">jayasankarbollam01@gmail.com</a></p>
 
 ###
 ## 🌐 Socials:
