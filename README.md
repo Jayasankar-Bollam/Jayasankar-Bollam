@@ -82,10 +82,18 @@
 </div>
 
 ###
+My GitHub Stats:
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Jayasankar-Bollam/Jayasankar-Bollam/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/Jayasankar-Bollam/Jayasankar-Bollam/languages-output/languages.svg" height="150" alt="languages graph"  />
-</div>
 
-###
+<p>
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Jayasankar-Bollam&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="Jayasankar's GitHub status" />
+</p>
+<p>
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Jayasankar-Bollam&theme=algolia" alt="Jayasankar" />
+</p>
+
+---
+
+### Top Usage Languages:
+
+<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayasankar-Bollam&layout=compact&theme=algolia&hide_border=true&&langs_count=10" />
