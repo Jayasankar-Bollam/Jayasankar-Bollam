@@ -17,7 +17,7 @@
 ###
 
 <p align="left">🔭 I’m currently working on Gen AI + RAG + Langchain + Fullstack web development<br>🌱 I’m currently learning AI<br>🤔 I’m looking for help with AI<br>💬 Ask me about Full Stack Development <br>📫 How to reach me:<a href="mailto:jayasankarbollam01@gmail.com">jayasankarbollam01@gmail.com<br>
-👋 Portfolio:<a href="Jayasankar.me"></p>
+👋 Portfolio:<a href="Jayasankar.me">Jayasankar.me</p>
 
 ###
 ## 🌐 Socials:
