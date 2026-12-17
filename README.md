@@ -8,7 +8,7 @@
 
 ###
 
-<p align="left">AI-Powered Full Stack Developer | MERN</p>
+<p align="left">AI-Powered Full Stack Developer | MERN | AI Engineer</p>
 
 ###
 
