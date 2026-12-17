@@ -20,7 +20,10 @@
 
 ###
 ## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/channels/@jayasankar07)[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/j_s_b_33_)[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayasankarbollam/)[![Reddit](https://img.shields.io/badge/Reddit-12100E?logo=reddit&logoColor=white)](https://www.reddit.com/user/Jayasankar07/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayasankarbollam/)
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/channels/@jayasankar07)
+[![Reddit](https://img.shields.io/badge/Reddit-12100E?logo=reddit&logoColor=white)](https://www.reddit.com/user/Jayasankar07/)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/j_s_b_33_)
 
 <h2 align="left">Skills</h2>
 
