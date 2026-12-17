@@ -17,7 +17,7 @@
 ###
 
 <p align="left">🔭 I’m currently working on Gen AI + RAG + Langchain + Fullstack web development<br>🌱 I’m currently learning AI<br>🤔 I’m looking for help with AI<br>💬 Ask me about Full Stack Development <br>📫 How to reach me:<a href="mailto:jayasankarbollam01@gmail.com">jayasankarbollam01@gmail.com<br>
-📫 Portfolio:<a href="Jayasankar.me">Jayasankar.me</a></p>
+📫 Portfolio:<a>https://Jayasankar.me</a></p>
 
 ###
 ## 🌐 Socials:
@@ -95,6 +95,6 @@ My GitHub Stats:
 
 ---
 
-### Top Usage Languages:
+
 
 <!-- <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayasankar-Bollam&layout=compact&theme=algolia&hide_border=true&&langs_count=10" /> -->
